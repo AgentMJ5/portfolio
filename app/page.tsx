@@ -18,7 +18,6 @@ import emailjs from "@emailjs/browser"; // ← add
 /* ------------ Config ------------ */
 const NAME = "Jathin Mandapati";
 const ROLE = "AI Tech Lead";
-const CERT_BADGE = "Certified Agentic AI System Architect";
 const EMAIL = "jatinvarma708@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/jathinvarma/";
 const GITHUB = "https://github.com/AgentMJ5";
@@ -434,7 +433,7 @@ export default function Page() {
             <div className="col-span-12 lg:col-span-7 xl:col-span-8">
               <motion.h1 className="text-5xl md:text-6xl xl:text-7xl font-semibold tracking-tight">{NAME}</motion.h1>
               <motion.p className="mt-3 text-sky-300 text-2xl xl:text-3xl">
-                {ROLE} · {CERT_BADGE}
+                {ROLE}
               </motion.p>
 
               <motion.div className="mt-5 h-12 relative">
