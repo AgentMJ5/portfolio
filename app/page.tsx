@@ -21,7 +21,7 @@ const ROLE = "AI Tech Lead";
 const EMAIL = "jatinvarma708@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/jathinvarma/";
 const GITHUB = "https://github.com/AgentMJ5";
-const RESUME_URL = "/docs/JathinVarmaMandapati.pdf";
+const RESUME_URL = "/docs/JM.pdf";
 const PHONE = "+91 7013224103";
 const LOCATION = "Hyderabad, India";
 const EASE = cubicBezier(0.22, 1, 0.36, 1);
@@ -488,8 +488,8 @@ export default function Page() {
             <motion.div className="grid sm:grid-cols-4 gap-4" {...fadeIn(0.1)}>
               {[
                 {k:"Projects Completed",v:"10+"},
-                {k:"Years of Experience",v:"3+ overall"},
-                {k:"AI Experience",v:"2.5+ years"},
+                {k:"AI & ML Experience",v:"4 years"},
+                {k:"Generative AI",v:"2.5+ years"},
                 {k:"Technologies Mastered",v:"15+"},
               ].map(card=>(
                 <div key={card.k} className="glass-tile p-6">
