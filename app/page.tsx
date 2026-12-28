@@ -17,7 +17,7 @@ import emailjs from "@emailjs/browser"; // ← add
 
 /* ------------ Config ------------ */
 const NAME = "Jathin Mandapati";
-const ROLE = "Generative AI Engineer";
+const ROLE = "AI Tech Lead";
 const CERT_BADGE = "Certified Agentic AI System Architect";
 const EMAIL = "jatinvarma708@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/jathinvarma/";
@@ -180,6 +180,7 @@ const techGroups = [
 
 /* Journey logos (put these files in /public/logos/...) */
 const orgLogo: Record<string, string> = {
+  "mynugen.ai": "/logos/mynugen.png",
   "Cybermindr (WATI Group)": "/logos/cybermindr.png",
   "WATI": "/logos/wati.png",
   "Digi Tele Networks": "/logos/digitele.jpeg",
@@ -191,7 +192,20 @@ const orgLogo: Record<string, string> = {
 type Step = { period: string; role: string; org: string; location?: string; bullets: string[]; tech?: string[] };
 const journey: Step[] = [
   {
-    period: "Apr 2025 – Present",
+    period: "Nov 2025 – Present",
+    role: "AI Engineer & Tech Lead",
+    org: "mynugen.ai",
+    location: "Hyderabad (Remote)",
+    bullets: [
+      "Lead the technical direction of the AI team and own delivery of quaia's AI components, an AI-powered college admissions platform.",
+      "Build quaia's AI agent on LLMs and vector databases, with human-in-the-loop governance.",
+      "Develop profile scoring across nine admissions criteria, college matching and essay feedback.",
+      "Design evaluation, guardrails and access controls so outputs stay accurate, safe and grounded."
+    ],
+    tech: ["LLMs", "RAG", "Vector Databases", "Agentic AI", "LangChain"]
+  },
+  {
+    period: "Apr 2025 – Oct 2025",
     role: "AI Engineer",
     org: "Cybermindr (WATI Group)",
     location: "Hyderabad",
@@ -275,11 +289,11 @@ const fadeInList = (delay = 0) => ({
 const CompanyBadge = ({ org }: { org: string }) => (
   <div
     className={`inline-flex items-center justify-center rounded-md ring-1 ring-slate-800 overflow-hidden flex-shrink-0
-      ${org.includes("Cybermindr") ? "bg-white" : "bg-slate-900/70"}
+      ${org.includes("Cybermindr") || org === "mynugen.ai" ? "bg-white" : "bg-slate-900/70"}
       size-12 md:size-14 xl:size-16`}
     style={{ transform: "translateZ(0)", backfaceVisibility: "hidden" }}
   >
-    {orgLogo[org] && (
+    {orgLogo[org] ? (
       <Image
         src={orgLogo[org]}
         alt={org}
@@ -287,6 +301,10 @@ const CompanyBadge = ({ org }: { org: string }) => (
         height={56}
         className="object-contain select-none pointer-events-none"
       />
+    ) : (
+      <span className="text-xl md:text-2xl font-semibold text-slate-300 select-none">
+        {org.charAt(0).toUpperCase()}
+      </span>
     )}
   </div>
 );
