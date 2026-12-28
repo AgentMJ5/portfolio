@@ -189,13 +189,14 @@ const orgLogo: Record<string, string> = {
 };
 
 /* Professional Journey (resume-aligned) */
-type Step = { period: string; role: string; org: string; location?: string; bullets: string[]; tech?: string[] };
+type Step = { period: string; role: string; org: string; location?: string; note?: string; bullets: string[]; tech?: string[] };
 const journey: Step[] = [
   {
     period: "Nov 2025 – Present",
     role: "AI Engineer & Tech Lead",
     org: "mynugen.ai",
-    location: "Hyderabad (Remote) · via Intellixaa IT Solutions",
+    location: "Hyderabad (Remote)",
+    note: "Engaged through Intellixaa IT Solutions",
     bullets: [
       "Lead the technical direction of the AI team and own delivery of quaia's AI components, an AI-powered college admissions platform.",
       "Build quaia's AI agent on LLMs and vector databases, with human-in-the-loop governance.",
@@ -556,6 +557,10 @@ export default function Page() {
                       <div className="mt-1 text-2xl font-semibold">
                         {s.role} — <span className="text-white/95">{s.org}</span>
                       </div>
+
+                      {s.note && (
+                        <div className="mt-1 text-sm text-slate-400">{s.note}</div>
+                      )}
 
                       <ul className="mt-3 list-disc ml-5 text-slate-300 space-y-1">
                         {s.bullets.map((b, bi) => <li key={bi}>{b}</li>)}
