@@ -475,7 +475,7 @@ export default function Page() {
       <section id="about" className="min-h-[60svh] flex items-center py-8 md:py-12">
         <div className="w-full px-6 md:px-12 xl:px-20 2xl:px-28">
           <motion.h2 className="text-3xl md:text-4xl font-semibold mb-4 text-center" {...fadeIn(0)}>About Me</motion.h2>
-          <div className="grid md:grid-cols-1 gap-6">
+          <div className="glass p-6 md:p-10 grid md:grid-cols-1 gap-6">
             <motion.div {...fadeIn(0.05)}>
               <p className="w-full text-3xl md:text-3xl mx-auto">
                 Hi, I’m Jathin. I like taking fuzzy ideas and turning them into clean, fast, no-drama products. I start simple, prove value, then layer in the fancy bits. I come from an MSc in Artificial Intelligence, so I know the theory, but I care more about what actually ships.
@@ -492,8 +492,8 @@ export default function Page() {
                 {k:"AI Experience",v:"2.5+ years"},
                 {k:"Technologies Mastered",v:"15+"},
               ].map(card=>(
-                <div key={card.k} className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 card-hover transition will-change-transform hover:-translate-y-0.5 active:translate-y-0">
-                  <div className="text-slate-400 text-sm">{card.k}</div>
+                <div key={card.k} className="glass-tile p-6">
+                  <div className="text-slate-200/80 text-sm">{card.k}</div>
                   <div className="text-3xl font-semibold mt-1">{card.v}</div>
                 </div>
               ))}
