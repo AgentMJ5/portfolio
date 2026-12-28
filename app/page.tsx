@@ -195,7 +195,7 @@ const journey: Step[] = [
     period: "Nov 2025 – Present",
     role: "AI Engineer & Tech Lead",
     org: "mynugen.ai",
-    location: "Hyderabad (Remote)",
+    location: "Hyderabad (Remote) · via Intellixaa IT Solutions",
     bullets: [
       "Lead the technical direction of the AI team and own delivery of quaia's AI components, an AI-powered college admissions platform.",
       "Build quaia's AI agent on LLMs and vector databases, with human-in-the-loop governance.",
