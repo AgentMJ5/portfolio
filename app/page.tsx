@@ -404,7 +404,7 @@ export default function Page() {
       <motion.div style={{ scaleX: progress }} className="fixed top-0 left-0 right-0 h-1 origin-left bg-gradient-to-r from-sky-400 via-emerald-400 to-fuchsia-400 z-50" />
       <header className="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-slate-950/60 bg-slate-950/80 border-b border-slate-900">
         <nav className="w-full px-6 md:px-12 xl:px-20 2xl:px-28 h-16 flex items-center justify-between">
-          <Link href="#hero" className="text-xl font-semibold hover:text-white">&lt;Sensei /&gt;</Link>
+          <Link href="#hero" className="text-xl font-semibold hover:text-white">&lt;JM /&gt;</Link>
           <div className="hidden md:flex items-center gap-6 text-sm text-slate-300">
             <Link href="#expertise" className="hover:text-white">Technical</Link>
             <Link href="#journey" className="hover:text-white">Professional Journey</Link>
